@@ -1,9 +1,10 @@
 import Grid from "../components/Grid";
+import Navbar from "../components/Navbar";
 
 export default function HomePage() {
   return (
     <main>
-      <h1>Mi Portafolio</h1>
+      <Navbar />
       <Grid />
     </main>
   );

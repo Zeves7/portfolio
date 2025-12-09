@@ -1,0 +1,52 @@
+/* src/styles/navbar.module.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+
+.left {
+  display: flex;
+  gap: 1rem;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.link {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: #fff;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+}
+
+.projectInfo {
+  text-align: right;
+}
+
+.projectInfo h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.projectInfo p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #bbb;
+}
