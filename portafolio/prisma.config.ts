@@ -9,6 +9,6 @@ export default defineConfig({
     path: "prisma/migrations",
   },
   datasource: {
-    url: env("DATABASE_URL"),
+    url: "file:./data_base/proyectos.db", // ruta relativa a tu DB
   },
 });
