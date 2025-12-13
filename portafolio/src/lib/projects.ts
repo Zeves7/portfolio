@@ -6,7 +6,8 @@ export type Project = {
   image: string;
   description: string;
   link: string;
-};
+  repoUrl: string;
+  liveUrl?: string};
 
 export const projects: Project[] = [
   {
@@ -16,6 +17,7 @@ export const projects: Project[] = [
     description:
       "Una landing page moderna para un restaurante italiano con menú interactivo.",
     link: "/projects/project1",
+    repoUrl: "/projects/project1",
   },
   {
     id: "project2",
@@ -23,7 +25,8 @@ export const projects: Project[] = [
     image: "/images/projects/project2.png",
     description:
       "Tienda online con carrito de compras y pasarela de pagos integrada.",
-    link: "/projects/project2",
+      link: "/projects/project2",
+    repoUrl: "/projects/project2",
   },
   {
     id: "project3",
@@ -32,5 +35,6 @@ export const projects: Project[] = [
     description:
       "Un blog con recetas italianas, buscador y sistema de comentarios.",
     link: "/projects/project3",
+    repoUrl: "/projects/project3",
   },
 ];

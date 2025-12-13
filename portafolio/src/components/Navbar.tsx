@@ -3,7 +3,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { projects } from "../lib/proyects";
+import { projects } from "../lib/projects";
 import styles from "../styles/navbar.module.css";
 
 export default function Navbar() {
